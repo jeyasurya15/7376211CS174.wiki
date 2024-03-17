@@ -19,6 +19,12 @@ REST APIs
 ![Screenshot 2024-03-17 144255](https://github.com/jeyasurya15/7376211CS174/assets/149194229/941b3cbf-7866-45ad-b1cd-ac5685460e0b)
 11) /name
 ![Screenshot 2024-03-17 144412](https://github.com/jeyasurya15/7376211CS174/assets/149194229/6e11f81e-107a-478b-b3c7-23b2d91def64)
+12)/regno
+![Screenshot 2024-03-17 144537](https://github.com/jeyasurya15/7376211CS174/assets/149194229/951b7624-4936-49a6-9175-93b43e7641bc)
+13)/dept
+![Screenshot 2024-03-17 144643](https://github.com/jeyasurya15/7376211CS174/assets/149194229/cb6db66d-f101-4812-9e76-f4f1362b86e5)
+14)/color
+![Screenshot 2024-03-17 144823](https://github.com/jeyasurya15/7376211CS174/assets/149194229/beda451c-bf68-4943-912b-899ee2b613df)
 
 
 
