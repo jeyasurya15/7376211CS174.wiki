@@ -27,6 +27,11 @@ REST APIs
 ![Screenshot 2024-03-17 144823](https://github.com/jeyasurya15/7376211CS174/assets/149194229/beda451c-bf68-4943-912b-899ee2b613df)
 
 
+15) Dockerfile creation
+![Screenshot 2024-03-17 151823](https://github.com/jeyasurya15/7376211CS174/assets/149194229/0ce4ede5-cad6-4997-9e49-a23548b9b958)
+
+
+
 
 
 
