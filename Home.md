@@ -10,6 +10,19 @@ Welcome to the 7376211CS174 wiki!
 7)starting the docker engine
 8)run hello.go
 ![image](https://github.com/jeyasurya15/7376211CS174/assets/149194229/0341d21d-8083-47d2-92f7-99b6bdc15112)
+9)hello.exe
+	
+![Screenshot (3)](https://github.com/jeyasurya15/7376211CS174/assets/149194229/bb6a4dd3-e571-4d73-8c2e-bb94d4304bec)
+
+REST APIs
+10) /hello
+![Screenshot 2024-03-17 144255](https://github.com/jeyasurya15/7376211CS174/assets/149194229/941b3cbf-7866-45ad-b1cd-ac5685460e0b)
+11) /name
+![Screenshot 2024-03-17 144412](https://github.com/jeyasurya15/7376211CS174/assets/149194229/6e11f81e-107a-478b-b3c7-23b2d91def64)
+
+
+
+
 
 
 
