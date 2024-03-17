@@ -48,6 +48,12 @@ Now create new Docker file and in cmd docker build -t 7376211cs174-multistage  .
 
 ![Screenshot (5)](https://github.com/jeyasurya15/7376211CS174/assets/149194229/de7338c5-9e16-4c42-a71e-d5314143c555)
 
+18)Pushed in Github
+![Screenshot (11)](https://github.com/jeyasurya15/7376211CS174/assets/149194229/4d5d6be6-543c-4bf5-bea5-7f47b78153a9)
+![Screenshot (10)](https://github.com/jeyasurya15/7376211CS174/assets/149194229/f43d7538-754e-4147-a5d6-13831c4b7b0f)
+
+
+
 
 
 
