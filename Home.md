@@ -30,6 +30,26 @@ REST APIs
 15) Dockerfile creation
 ![Screenshot 2024-03-17 151823](https://github.com/jeyasurya15/7376211CS174/assets/149194229/0ce4ede5-cad6-4997-9e49-a23548b9b958)
 
+16)--docker build -t 7376211cs174 . and -->docker images[the file size is too large]-->So,we have to do the best practice
+![Screenshot (4)](https://github.com/jeyasurya15/7376211CS174/assets/149194229/0ce91ac0-056a-4d1d-9eb4-ba1b6ffaba23)
+![Screenshot 2024-03-17 151823](https://github.com/jeyasurya15/7376211CS174/assets/149194229/49ddd118-cfdc-4c41-9719-96e3fffc52de)
+ 
+
+17)Docker Best Practice:
+   *Built in one place and executed that in another place
+Now create new Docker file and in cmd docker build -t 7376211cs174-multistage  . and then now give docker images  -->the file size is now small.
+--docker login and
+--to rename the images name-->docker tag 7376211cs174-multistage jeyasuryac/golang
+--and now to push the images -->docker push jeyasuryac/golang
+
+![Screenshot (6)](https://github.com/jeyasurya15/7376211CS174/assets/149194229/a3b6aec7-8348-49ef-a738-fd2ffe3cc512)
+
+![Screenshot (8)](https://github.com/jeyasurya15/7376211CS174/assets/149194229/b2f8bfdf-f7be-4673-9b26-371ef4569923)
+
+![Screenshot (5)](https://github.com/jeyasurya15/7376211CS174/assets/149194229/de7338c5-9e16-4c42-a71e-d5314143c555)
+
+
+
 
 
 
